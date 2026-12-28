@@ -4,8 +4,8 @@ I'm an Informatics Engineering student in Chile focused on software development.
 
 ## What I work with
 
-- **Backend:** Python, Flask, REST APIs
-- **Frontend:** JavaScript, HTML, CSS
+- **Backend:** Python, Flask, Django, REST APIs
+- **Frontend:** JavaScript, HTML5, CSS
 - **Tools & interests:** Git, GitHub, Linux
 
 ## Featured project
