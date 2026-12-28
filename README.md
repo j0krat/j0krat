@@ -23,6 +23,9 @@ A self-hosted, bilingual coaching web app for League of Legends.
 
 ## Let's connect
 
-I'm interested in internships and junior software development opportunities. You can find my work and contact me through [GitHub](https://github.com/j0krat).
+I'm interested in internships and junior software development opportunities.
 
-[LinkedIn](www.linkedin.com/in/joaquín-vejar-35517b411)
+- [LinkedIn](https://www.linkedin.com/in/joaqu%C3%ADn-vejar-35517b411)
+- [Email](mailto:jokrat.dev@gmail.com)
+- [GitHub](https://github.com/j0krat)
+
